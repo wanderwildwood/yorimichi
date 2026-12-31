@@ -1,6 +1,6 @@
 # Privacy
 
-Last updated 29 December 2026.
+Last updated 31 December 2026.
 
 Detour asks for one thing — where you are — and never sends it anywhere, because it has no
 way to send anything anywhere.
@@ -43,7 +43,7 @@ remembered (Android's "last known location"), which never leaves the phone eithe
 The destination is not stored either. While the app is open it is held only in Android's
 saved state for the app, so a walk survives the phone stopping the app in the background; it is
 never written to the app's storage. Close the app and the walk it gave you is forgotten; that is
-why the coordinate is on the screen for you to write down if you want it.
+why the coordinate is on the screen, under "About this place", for you to write down if you want it.
 
 ## What is stored, and where
 
@@ -70,7 +70,7 @@ destination is by construction within the walk's distance of you (at most 5 mile
 can infer roughly where you are.
 
 This only happens when you press that button. If you never press it, nothing ever crosses the
-boundary. If you would rather it did not, the coordinate is also printed on the screen and
+boundary. If you would rather it did not, the coordinate is also printed under "About this place" and
 you can take it wherever you like by hand.
 
 What that map application does with the coordinate is between you and its own privacy policy,

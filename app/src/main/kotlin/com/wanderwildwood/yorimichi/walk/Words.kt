@@ -63,11 +63,23 @@ fun arrivedWithin(units: Units): Distance = when (units) {
 fun oneDecimal(value: Double): String = String.format(Locale.US, "%.1f", value)
 
 /** The sixteen points of the compass, clockwise from north, and the word for each. */
-enum class CompassPoint(@StringRes val labelRes: Int) {
-    N(R.string.compass_n), NNE(R.string.compass_nne), NE(R.string.compass_ne), ENE(R.string.compass_ene),
-    E(R.string.compass_e), ESE(R.string.compass_ese), SE(R.string.compass_se), SSE(R.string.compass_sse),
-    S(R.string.compass_s), SSW(R.string.compass_ssw), SW(R.string.compass_sw), WSW(R.string.compass_wsw),
-    W(R.string.compass_w), WNW(R.string.compass_wnw), NW(R.string.compass_nw), NNW(R.string.compass_nnw),
+enum class CompassPoint(@StringRes val labelRes: Int, @StringRes val wordRes: Int) {
+    N(R.string.compass_n, R.string.direction_n),
+    NNE(R.string.compass_nne, R.string.direction_nne),
+    NE(R.string.compass_ne, R.string.direction_ne),
+    ENE(R.string.compass_ene, R.string.direction_ene),
+    E(R.string.compass_e, R.string.direction_e),
+    ESE(R.string.compass_ese, R.string.direction_ese),
+    SE(R.string.compass_se, R.string.direction_se),
+    SSE(R.string.compass_sse, R.string.direction_sse),
+    S(R.string.compass_s, R.string.direction_s),
+    SSW(R.string.compass_ssw, R.string.direction_ssw),
+    SW(R.string.compass_sw, R.string.direction_sw),
+    WSW(R.string.compass_wsw, R.string.direction_wsw),
+    W(R.string.compass_w, R.string.direction_w),
+    WNW(R.string.compass_wnw, R.string.direction_wnw),
+    NW(R.string.compass_nw, R.string.direction_nw),
+    NNW(R.string.compass_nnw, R.string.direction_nnw),
 }
 
 /** The sixteen-point compass point for a bearing. */

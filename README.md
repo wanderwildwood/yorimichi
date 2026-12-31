@@ -11,7 +11,7 @@ Press once and get somewhere to walk to, picked from random points around where 
 ## Features
 
 - **A place to walk to:** where random points fell thickest, or thinnest if you prefer.
-- **Simple directions:** an arrow, a distance and the coordinate.
+- **Simple directions:** an arrow, a distance and the way in words; the coordinate is one press away.
 - **Your map app:** one press hands the coordinate to it.
 - **Honest results:** it says how unusual the patch really was, often not very.
 - **Location check:** it shows how good and how old your position is.

@@ -22,11 +22,12 @@ already ships with.
 - Scatters a thousand points evenly over the disc around you, estimates how thickly they
   fell across it, and sends you to the thickest patch — or the thinnest, if you would rather
   have the empty part.
-- Draws an arrow, a distance and the coordinate, and nothing else. **There is no map in this
+- Draws an arrow, a distance and the direction in words. **There is no map in this
   app and there will not be one.** A grayscale basemap that pans and zooms is the worst thing
   this panel can be asked to draw, and the phone already has an offline map that does it
   properly. The coordinate is handed to that one with a `geo:` intent.
-- Says how thick the patch actually was, against what an even scatter would have given. Most
+- Keeps the coordinate, the bearing in degrees and how the points fell under "About this place".
+- Says there how thick the patch actually was, against what an even scatter would have given. Most
   runs come back somewhere ordinary, and it says so rather than dressing the answer up.
 - Says how good the fix under it is, and how old, because a walk scattered around where the
   phone was twenty minutes ago is a different walk.
