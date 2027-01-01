@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Detour</string>
+
+    <!-- ============================================================ -->
+    <!-- Walk screen: the one main screen -->
+
+    <!-- Top bar title: the app's name -->
+    <string name="walk_title">Detour</string>
+    <!-- Cog button in the top bar, read aloud by a screen reader -->
+    <string name="walk_cd_settings">Einstellungen</string>
+
+    <!-- Before the location permission is granted -->
+    <string name="walk_asking_why">Detour muss wissen, wo du bist, um seine Punkte um dich herum zu verteilen.</string>
+    <string name="walk_asking_privacy">Es bleibt auf dem Telefon und wird nirgendwohin gesendet. Die App hat keinen Weg ins Netzwerk.</string>
+    <!-- Button that asks for the location permission (verb) -->
+    <string name="about_no_browser_address">Kein Browser installiert. Die Adresse ist %1$s.</string>
+    <string name="walk_no_map">Auf diesem Telefon gibt es keine Karten-App, um diesen Punkt zu öffnen.</string>
+    <string name="walk_allow">Erlauben</string>
+    <!-- When the location permission has been refused and Android will no longer ask -->
+    <string name="walk_refused_why">Der Standort ist für Detour nicht erlaubt, daher kann es nicht sagen, wo du bist.</string>
+    <string name="walk_refused_how">Erlaube ihn in den App-Einstellungen von Detour unter Berechtigungen, dann Standort, und wähle Präzisen Standort verwenden.</string>
+    <!-- Button that opens Detour's page in the system settings -->
+    <string name="walk_open_app_settings">App-Einstellungen öffnen</string>
+    <!-- Button that opens the system location settings, shown while location is off -->
+    <string name="walk_turn_on_location">Standort einschalten</string>
+
+    <!-- Before a walk. %1$s is the radius, e.g. "2 km" or "1 mile"; %2$s is one of the look_ phrases below -->
+    <string name="walk_within">Innerhalb von %1$s, %2$s.</string>
+    <!-- The big button that picks a point to walk to (verb) -->
+    <string name="walk_go">Los</string>
+
+    <!-- After a walk is picked. %1$s is a compass bearing, e.g. "NNE 32°"; shown when the phone has no compass -->
+    <string name="walk_bearing_no_compass">%1$s — kein Kompass auf diesem Telefon</string>
+    <!-- Button that hands the point to a map app -->
+    <string name="walk_open_in_maps">In Karten öffnen</string>
+    <!-- Button that picks a new point instead of this one -->
+    <string name="walk_somewhere_else">Woanders</string>
+
+    <!-- Which end of the random scatter to walk to. Lower case: they are used mid-sentence after walk_within, and capitalized by the app for the settings row -->
+    <string name="look_gather">wo die Punkte sich sammeln</string>
+    <string name="look_thin">wo sie dünner werden</string>
+
+    <!-- ============================================================ -->
+    <!-- Walk screen: distances, the compass, and what is known about the fix.
+         Every %1$s below that stands for a number is given already written out, in
+         Western digits -->
+
+    <!-- Distances. %1$s is a whole number for feet and meters, and has one decimal
+         place for miles and kilometers, e.g. "0.6 mi" or "1.0 km" -->
+    <string name="walk_arrived">Du bist hier</string>
+    <!-- %1$s is a distance, e.g. "80 ft" -->
+    <string name="walk_arrived_within">Innerhalb von %1$s vom Punkt</string>
+    <!-- %1$s is an age, e.g. "2 min" -->
+    <string name="walk_lost_old">Position vor %1$s verloren, daher folgt die Entfernung dir nicht</string>
+    <string name="walk_lost_none">Keine Position, daher folgt die Entfernung dir nicht</string>
+    <string name="walk_lost_off">Standort ist aus, daher folgt die Entfernung dir nicht</string>
+    <string name="distance_feet">%1$s ft</string>
+    <string name="distance_miles">%1$s mi</string>
+    <string name="distance_metres">%1$s m</string>
+    <string name="distance_kilometres">%1$s km</string>
+
+    <!-- The walks offered in settings, and shown in walk_within. Metric ones use
+         distance_metres and distance_kilometres above. Miles are spelled out here,
+         not abbreviated -->
+    <string name="radius_quarter_mile">¼ Meile</string>
+    <string name="radius_half_mile">½ Meile</string>
+    <!-- %1$s is 1, 3 or 5 -->
+    <plurals name="radius_miles">
+        <item quantity="one">%1$s Meile</item>
+        <item quantity="other">%1$s Meilen</item>
+    </plurals>
+
+    <!-- The sixteen compass points, abbreviated, beside the arrow: N is north, NNE is
+         north-northeast, and so on round. Keep them as short as they are here -->
+    <string name="compass_n">N</string>
+    <string name="compass_nne">NNO</string>
+    <string name="compass_ne">NO</string>
+    <string name="compass_ene">ONO</string>
+    <string name="compass_e">O</string>
+    <string name="compass_ese">OSO</string>
+    <string name="compass_se">SO</string>
+    <string name="compass_sse">SSO</string>
+    <string name="compass_s">S</string>
+    <string name="compass_ssw">SSW</string>
+    <string name="compass_sw">SW</string>
+    <string name="compass_wsw">WSW</string>
+    <string name="compass_w">W</string>
+    <string name="compass_wnw">WNW</string>
+    <string name="compass_nw">NW</string>
+    <string name="compass_nnw">NNW</string>
+    <!-- The bearing beside the arrow, e.g. "NNE 32°". %1$s is a compass point from
+         above, %2$s the bearing in whole degrees, 0 to 359 -->
+    <string name="bearing">%1$s %2$s°</string>
+
+    <!-- Under the distance: how the random points fell where the walk was sent, compared
+         with an even spread of them. %1$s is how many times, with one decimal place,
+         always 2.0 or more -->
+    <string name="reading_thicker">Die Punkte lagen hier %1$s-mal dichter als bei gleichmäßiger Streuung.</string>
+    <string name="reading_little_thicker">Etwas dichter hier als bei gleichmäßiger Streuung.</string>
+    <string name="reading_ordinary">Nicht dichter hier als der Zufall üblicherweise hergibt.</string>
+    <string name="reading_little_thinner">Etwas dünner hier als bei gleichmäßiger Streuung.</string>
+    <string name="reading_thinner">Die Punkte lagen hier %1$s-mal dünner als bei gleichmäßiger Streuung.</string>
+
+    <!-- Before a walk: what the phone knows about its own position (a "fix", from GPS) -->
+    <!-- No position at all yet; the GPS is listening -->
+    <string name="fix_searching">Suche GPS-Position</string>
+    <string name="hint_searching">GPS braucht freien Himmel. Drinnen kann es Minuten dauern oder nie klappen.</string>
+    <!-- No position at all after two minutes of listening -->
+    <string name="fix_not_found">Noch keine GPS-Position</string>
+    <string name="hint_not_found">Versuch es draußen, weg von Wänden und hohen Gebäuden, mit geöffnetem Bildschirm. Detour macht weiter, sobald eine Position da ist.</string>
+    <!-- No position at all, and location is switched off for the whole phone -->
+    <string name="fix_off">Standort ist auf diesem Telefon aus</string>
+    <string name="hint_off">Detour braucht ihn an, um zu finden, wo du bist.</string>
+    <!-- An old position is being used. %1$s is an age from the age_ strings below, e.g. "2 hr" -->
+    <string name="fix_stale">Von dort, wo das Telefon vor %1$s war</string>
+    <!-- Under fix_stale, while the GPS is still listening -->
+    <string name="hint_stale_looking">Suche weiter nach einer frischen Position und nutze sie, sobald eine kommt.</string>
+    <!-- Under fix_stale, while location is switched off -->
+    <string name="hint_stale_off">Standort ist aus, daher kann sie nicht nach einer frischen suchen.</string>
+    <string name="fix_unknown_accuracy">Position mit unbekannter Genauigkeit</string>
+    <!-- %1$s is a distance from the distance_ strings above, e.g. "10 m" -->
+    <string name="fix_good_to">Position auf %1$s genau</string>
+    <!-- How old the fix is. "min" is minutes and "hr" is hours, abbreviated -->
+    <string name="age_minutes">%1$s min</string>
+    <string name="age_hours">%1$s Std.</string>
+    <plurals name="age_days">
+        <item quantity="one">%1$s Tag</item>
+        <item quantity="other">%1$s Tage</item>
+    </plurals>
+
+    <!-- ============================================================ -->
+    <!-- Settings screen -->
+
+    <string name="settings_title">Einstellungen</string>
+    <!-- Top bar buttons, read aloud by a screen reader -->
+    <string name="settings_cd_close">Schließen</string>
+    <string name="settings_cd_about">Über</string>
+    <!-- Setting row: the walk radius -->
+    <string name="settings_radius">Wie weit es dich schicken darf</string>
+    <!-- Setting row: which end of the scatter to walk to -->
+    <string name="settings_look_for">Suche nach</string>
+    <!-- Setting row: the units distances are shown in, and its two values -->
+    <string name="settings_distances">Entfernungen</string>
+    <string name="settings_units_imperial">Meilen und Fuß</string>
+    <string name="settings_units_metric">Kilometer und Meter</string>
+
+    <!-- ============================================================ -->
+    <!-- About: a short description, then drawers. Keep the names of the app, projects and licences as they are -->
+
+    <!-- Heading. %1$s is the version number, e.g. 0.1.0 -->
+    <string name="about_title">Detour %1$s</string>
+    <!-- The short description, unheaded -->
+    <string name="about_what">Detour gibt dir einen Ort in Gehweite, ausgewählt aus den eigenen Zufallszahlen des Telefons, und zeigt dir den Weg.</string>
+    <string name="about_randomness">Die Zahlen kommen vom eigenen Zufallsgenerator des Telefons. Sie sind nicht quantenmechanisch, und es ist nicht gezeigt, dass irgendetwas hier irgendetwas weiß.</string>
+    <!-- Drawers -->
+    <string name="about_safety_heading">Bevor du losgehst</string>
+    <!-- Also shown with the destination, and once on first opening -->
+    <string name="safety_notice">Zufällige Orte können Privatgelände oder unsicher sein. Achte Schilder und Eigentümer, und geh nirgendwohin, wo du ohne die App nicht hingehen würdest.</string>
+    <string name="about_privacy_heading">Datenschutz</string>
+    <string name="about_privacy">Alles bleibt auf diesem Telefon. Die App hat keinen Internetzugang, daher wird nichts irgendwohin gesendet und nichts über dich gesammelt.\n\nSie nutzt den Standort des Telefons, solange sie geöffnet ist, um einen Spaziergang um dich herum anzusetzen. Die letzte Position wird auf dem Telefon gespeichert, nur eine einzige, damit die App auch drinnen starten kann. „In Karten öffnen“ übergibt das Ziel an die Karten-App, die du wählst; die App hat keine eigene Karte. Die Links in Über öffnen deinen Browser oder deine E-Mail-App.\n\nEs gibt keine Werbung, keine Analysen und kein Tracking. Die App macht keine Sicherungen und hat keinen Export. „Feed the llamas“ in Über öffnet eine Spenden-Website (square.link) in deinem Browser, und nur wenn du darauf tippst. Die App sendet dorthin nichts; wenn du spendest, wird die Zahlung auf dieser Seite von Square abgewickelt, nicht von dieser App.</string>
+    <string name="about_terms_heading">Bedingungen</string>
+    <string name="about_terms">Diese App ist freie Software unter der GNU General Public License, Version 3, nur diese. Sie kommt ohne Gewährleistung: Nutzung auf eigenes Risiko.\n\nZufällige Orte können Privatgelände oder unsicher sein. Achte Schilder und Eigentümer, und geh nirgendwohin, wo du ohne die App nicht hingehen würdest. Eine Spende über „Feed the llamas“ ist freiwillig und schaltet nichts frei: Die App ist mit und ohne dieselbe.</string>
+    <!-- The donation link label, beside a drawing of a llama. A fixed phrase: a verb and an object, so the reader knows what pressing it does -->
+    <string name="about_feed_the_llamas">Feed the llamas</string>
+    <string name="about_no_browser">Kein Browser installiert.</string>
+    <!-- Button that closes the first-run notice -->
+    <string name="safety_ok">Verstanden</string>
+
+    <!-- Licenses: a drawer in the About -->
+    <string name="licences_title">Lizenzen</string>
+    <string name="licences_source_head">Quellcode</string>
+    <string name="licences_no_text">%s braucht hier keinen Lizenztext.</string>
+    <string name="licences_source">Quelle: %1$s</string>
+    <string name="licences_licence">Detour ist freie Software unter der GNU General Public License, Version 3, nur diese. Urheberrecht wander wildwood.</string>
+    <string name="licences_back">Zurück</string>
+    <string name="licences_full_head">Vollständige Texte</string>
+    <string name="licences_full_gpl">GNU General Public License v3 (vollständiger Text)</string>
+    <string name="licences_full_apache">Apache License 2.0 (vollständiger Text)</string>
+    <string name="licences_full_ofl">SIL Open Font License 1.1 (vollständiger Text)</string>
+    <!-- shared-about: contact row + privacy section (edit in /opt/projects/shared-about) -->
+    <string name="about_write_to">An %1$s schreiben</string>
+    <string name="about_no_mail_app">Keine E-Mail-App installiert. Die Adresse ist %1$s.</string>
+    <!-- shared-about: what a screen reader says for an About drawer, the heading passed in -->
+    <string name="about_open_drawer">%1$s öffnen</string>
+    <string name="about_close_drawer">%1$s schließen</string>
+    <string name="about_intro_head">Was sie tut</string>
+    <string name="about_contact_head">Kontakt</string>
+    <string name="about_links_head">Links</string>
+    <string name="privacy_who_title">Wer wir sind</string>
+    <string name="privacy_who">Diese App wird von wander wildwood gemacht, einem unabhängigen Entwickler: eine Person, kein Unternehmen. Damit ist wander wildwood verantwortlich für alles, was die App selbst verarbeitet, und das ist sehr wenig: Was du eingibst, bleibt auf diesem Telefon, außer du sendest es selbst irgendwohin, und beim Entwickler kommt nichts an.</string>
+    <string name="privacy_contact_title">Kontaktaufnahme</string>
+    <string name="privacy_contact">Schreibe an email@wanderthe.dev, wegen deiner Daten oder wegen allem anderen.</string>
+    <string name="privacy_rights_title">Deine Rechte</string>
+    <string name="privacy_rights">Nach der DSGVO kannst du verlangen, die über dich gespeicherten Daten einzusehen, sie berichtigen oder löschen zu lassen, ihre Verwendung einzuschränken oder ihr zu widersprechen, eine Kopie mitzunehmen, eine Einwilligung zu widerrufen und dich bei einer Datenschutzaufsichtsbehörde zu beschweren. Da die App das Gespeicherte nur auf deinem Telefon hält, kannst du das meiste selbst tun: die App-Daten in Androids Einstellungen löschen oder die App deinstallieren.</string>
+    <string name="privacy_basis_title">Rechtsgrundlage und Speicherdauer</string>
+    <string name="privacy_basis">Die App gibt dem Entwickler keine personenbezogenen Daten, daher braucht der Entwickler dafür keine Rechtsgrundlage nach der DSGVO. Was die App auf diesem Telefon tut, tut sie für dich und deinen eigenen Gebrauch.</string>
+    <string name="privacy_kept">Was die App auf diesem Telefon speichert, bleibt, bis du es löschst, die App-Daten in Androids Einstellungen löschst oder die App deinstallierst. Alles, was außerhalb der App gespeichert, geteilt oder synchronisiert wird, bleibt dort, bis es dort entfernt wird.</string>
+    <string name="privacy_home">Wenn Home, der Launcher des Autors, auf dem Telefon ist, folgt die App dessen Dunkelmodus-Schalter. Sie fragt Home nur, ob der Dunkelmodus an ist, und die Antwort bleibt auf dem Telefon.</string>
+    <string name="legal_updated">Zuletzt aktualisiert am 29. Dezember 2026.</string>
+    <!-- /shared-about -->
+    <string name="settings_dark">Dunkelmodus</string>
+    <string name="settings_dark_on">An</string>
+    <string name="settings_dark_off">Aus</string>
+    <string name="page_arrow_previous">Vorherige Seite</string>
+    <string name="page_arrow_next">Nächste Seite</string>
+</resources>
